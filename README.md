@@ -4,7 +4,7 @@
 
 Morse Mo is a pocket telegraph station: a big signal lamp, a scrolling paper tape, and a brass telegraph key — plus a full Koch-method course so you can actually learn to copy Morse by ear. No API keys, no uploads, no account: the International (ITU) Morse code, timed to the standard, running entirely in your browser.
 
-Morse Mo is OpenX Project 48. The idea takes the classic ingredients every Morse trainer shares — the translator, the tap-key, the Koch lessons (LCWO.net, CW-Trainer) — and rebuilds them as one single-file studio in the OpenX style: lamp, key, tape and trainer on one screen, free to use offline.
+Morse Mo is MGL Project 48. The idea takes the classic ingredients every Morse trainer shares — the translator, the tap-key, the Koch lessons (LCWO.net, CW-Trainer) — and rebuilds them as one single-file studio in the Mountain Grey Lab style: lamp, key, tape and trainer on one screen, free to use offline.
 
 **Live demo:** https://openx-mo.vercel.app/morse-mo/
 
@@ -22,7 +22,7 @@ Morse Mo is OpenX Project 48. The idea takes the classic ingredients every Morse
 
 ## Free vs Pro
 
-| | Free | OpenX Pro |
+| | Free | MGL Pro |
 |---|---|---|
 | Speed | 5–15 WPM | up to 40 WPM |
 | Koch lessons | 1–2 | all 20 |
@@ -31,7 +31,7 @@ Morse Mo is OpenX Project 48. The idea takes the classic ingredients every Morse
 | Morse poster PNG | 1024px | 2048px |
 | WAV audio export | — | Yes |
 
-Pro keys are validated against the OpenX license endpoint (`https://openx-mo.vercel.app/api/pro/validate`); the key is stored per-device and revalidated on load (offline grace keeps Pro until a check succeeds). Checkout is Paddle (Monthly US$9.99 / Yearly US$88 / Lifetime US$166).
+Pro keys are validated against the Mountain Grey Lab license endpoint (`https://openx-mo.vercel.app/api/pro/validate`); the key is stored per-device and revalidated on load (offline grace keeps Pro until a check succeeds). Checkout is Paddle (Monthly US$9.99 / Yearly US$88 / Lifetime US$166).
 
 ## Run it
 
