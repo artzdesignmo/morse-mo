@@ -1,4 +1,4 @@
-# Morse Mo — Pocket Telegraph Station
+# Morse — Pocket Telegraph Station
 
 **Type a message. Watch it flash and beep in Morse code. Then send your own with the brass key.**
 
