@@ -2,13 +2,13 @@
 
 **Type a message. Watch it flash and beep in Morse code. Then send your own with the brass key.**
 
-Morse Mo is a pocket telegraph station: a big signal lamp, a scrolling paper tape, and a brass telegraph key — plus a full Koch-method course so you can actually learn to copy Morse by ear. No API keys, no uploads, no account: the International (ITU) Morse code, timed to the standard, running entirely in your browser.
+Morse is a pocket telegraph station: a big signal lamp, a scrolling paper tape, and a brass telegraph key — plus a full Koch-method course so you can actually learn to copy Morse by ear. No API keys, no uploads, no account: the International (ITU) Morse code, timed to the standard, running entirely in your browser.
 
-Morse Mo is MGL Project 48. The idea takes the classic ingredients every Morse trainer shares — the translator, the tap-key, the Koch lessons (LCWO.net, CW-Trainer) — and rebuilds them as one single-file studio in the Mountain Grey Lab style: lamp, key, tape and trainer on one screen, free to use offline.
+Morse is MGL Project 48. The idea takes the classic ingredients every Morse trainer shares — the translator, the tap-key, the Koch lessons (LCWO.net, CW-Trainer) — and rebuilds them as one single-file studio in the Mountain Grey Lab style: lamp, key, tape and trainer on one screen, free to use offline.
 
 **Live demo:** https://openx-mo.vercel.app/morse-mo/
 
-![Morse Mo](screenshot.png)
+![Morse](screenshot.png)
 
 ## What it does
 
@@ -47,7 +47,7 @@ Morse code is real — the International (ITU) code, used by telegraph operators
 
 ## Credits
 
-Koch-method teaching follows the tradition of [LCWO.net](https://lcwo.net/) and the open-source [CW-Trainer](https://spasutto.github.io/cw-trainer/) — the lesson structure and the learn-by-ear idea, re-imagined as a single-file studio. Morse Mo shares no code with either.
+Koch-method teaching follows the tradition of [LCWO.net](https://lcwo.net/) and the open-source [CW-Trainer](https://spasutto.github.io/cw-trainer/) — the lesson structure and the learn-by-ear idea, re-imagined as a single-file studio. Morse shares no code with either.
 
 ## Support
 
